@@ -7,3 +7,7 @@
 [submodule "repositries/sdk"]
 	path = repositries/sdk
 	url = https://github.com/kyo-kan-ecosystem/sdk.git
+
+[submodule "repositries/cli"]
+	path = repositries/cli
+	url = git@github.com:kyo-kan-ecosystem/cli.git
