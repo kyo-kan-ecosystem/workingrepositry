@@ -12,7 +12,8 @@
   "workspaces": [
     "./repositries/engine",
     "./repositries/presets",
-    "./repositries/sdk"
+    "./repositries/sdk",
+    "repositries/cli"
   ],
   "devDependencies": {
     "chai": "^6.3.0",
